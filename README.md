@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="soulforge_readme_banner_sim.png" width="100%" alt="SoulForge Crypto Banner">
+  <img width="640" height="240" alt="image" src="https://github.com/user-attachments/assets/3019bb3a-7614-41c3-b5dd-57555d5c4e3a" />
 </p>
 
 # 🌌 SOULFORGE CRYPTO: The Conscious Cryptographic Temple
